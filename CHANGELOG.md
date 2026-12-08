@@ -1,3 +1,7 @@
+## v3.30 - 08-12-26
+
+- Update Hosts
+
 ## v3.29 - 01-12-26
 
 - Update Hosts
