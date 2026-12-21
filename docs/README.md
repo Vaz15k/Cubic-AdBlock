@@ -54,3 +54,4 @@ This module has its hosts based on the lists below, **Special Thanks** to:
 - [1 Hosts](https://o0.pages.dev)
 - [Peter Lowe](https://pgl.yoyo.org/adservers)
 - [HaGeZi](https://github.com/hagezi/dns-blocklists)
+- [NetAPI](https://netapi.com/compromised-urls/)
