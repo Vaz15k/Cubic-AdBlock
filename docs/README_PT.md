@@ -54,3 +54,4 @@ Este módulo tem seus hosts baseados nas listas abaixo, **Agradecimentos Especia
 - [1 Hosts](https://o0.pages.dev)
 - [Peter Lowe](https://pgl.yoyo.org/adservers)
 - [HaGeZi](https://github.com/hagezi/dns-blocklists)
+- [NetAPI](https://netapi.com/compromised-urls/)

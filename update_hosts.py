@@ -103,7 +103,8 @@ host_lists = [
     "https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt",
     "https://pgl.yoyo.org/adservers/serverlist.php?showintro=0;hostformat=hosts",
     "https://raw.githubusercontent.com/badmojr/1Hosts/refs/heads/master/Lite/hosts.txt",
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/ultimate.txt",
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/ultimate.txt",
+    "https://netapi.com/api2/netapi-compromised-domains-short-hosts.txt",
 ]
 
 host_allow_list = [
@@ -223,6 +224,7 @@ header = rf"""
 #  Based Hosts:                                                      #
 #                  Steven Black | Peter Lowe | GoodbyeAds            #
 #                     Hagezi    |  NoTrack   | 1Hosts                #
+#                               NetAPI                               #
 #                                                                    #
 ######################################################################
 """
